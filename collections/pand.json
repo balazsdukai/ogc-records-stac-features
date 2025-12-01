@@ -1,0 +1,53 @@
+{
+  "crs": [
+    "http://www.opengis.net/def/crs/EPSG/0/7415"
+  ],
+  "description": "3D building models based on the 'pand' layer of the BAG dataset.",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          10000,
+          306250,
+          287760,
+          623690
+        ]
+      ],
+      "crs": "http://www.opengis.net/def/crs/EPSG/0/7415"
+    }
+  },
+  "id": "pand",
+  "itemType": "feature",
+  "links": [
+    {
+      "href": "https://api.3dbag.nl/collections/pand",
+      "rel": "self",
+      "title": "this document",
+      "type": "application/json"
+    },
+    {
+      "href": "https://api.3dbag.nl/collections/pand/items",
+      "rel": "items",
+      "title": "Pand items",
+      "type": "application/geo+json"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "rel": "license",
+      "title": "CC BY 4.0",
+      "type": "text/html"
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/4.0/rdf",
+      "rel": "license",
+      "title": "CC BY 4.0",
+      "type": "application/rdf+xml"
+    }
+  ],
+  "storageCrs": "http://www.opengis.net/def/crs/EPSG/0/7415",
+  "title": "Pand",
+  "version": {
+    "api": "0.1",
+    "collection": "v2023.10.08"
+  }
+}

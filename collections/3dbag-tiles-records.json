@@ -1,0 +1,24 @@
+{
+  "id": "3dbag-tiles-records",
+  "type": "Collection",
+  "itemType": "record",
+  "title": "3DBAG Tiles",
+  "description": "3DBAG tile downloads",
+
+  "extent": {
+    "spatial": {
+      "bbox": [[3.2507, 50.7242, 8.0850, 53.6090]],
+      "crs": "http://www.opengis.net/def/crs/OGC/1.3/CRS84"
+    },
+    "temporal": {
+      "interval": [["2025-09-03T00:00:00Z", null]]
+    }
+  },
+  "links": [
+    {
+      "href": "http://localhost:8000/collections/3dbag-tiles-records/9-284-556.json",
+      "rel": "item",
+      "title": "Record of 3DBAG tile 9-284-556"
+    }
+  ]
+}

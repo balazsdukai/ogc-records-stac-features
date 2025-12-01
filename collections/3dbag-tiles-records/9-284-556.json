@@ -1,0 +1,69 @@
+{
+  "id": "9-284-556",
+  "type": "Feature",
+  "conformsTo": [
+    "http://www.opengis.net/spec/ogcapi-records-1/1.0/conf/record-core"
+  ],
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [ [ [ 4.36199, 51.99693 ], [ 4.37655, 51.99705 ], [ 4.37635, 52.00604 ], [ 4.36178, 52.00591 ], [ 4.36199, 51.99693 ] ] ]
+  },
+  "time": {
+    "date": "2025-09-03"
+  },
+  "properties": {
+    "title": "3DBAG tile 9-284-556",
+    "type": "dataset",
+    "license": "CC-BY-4.0",
+    "keywords": ["buildings", "addresses", "netherlands"],
+    "contacts": [
+      {
+        "name": "3DBAG",
+        "links": [
+          {
+            "href": "https://3dbag.nl",
+            "rel": "about",
+            "type": "text/html"
+          }
+        ],
+        "roles": [
+          "publisher"
+        ]
+      }
+    ]
+  },
+  "links": [
+    {
+      "href": "http://localhost:8000/collections/3dbag-tiles-records/9-284-556.json",
+      "rel": "self"
+    },
+    {
+      "href": "http://localhost:8000/collections/3dbag-tiles-records.json",
+      "rel": "collection"
+    },
+    {
+      "href": "https://data.3dbag.nl/v20250903/tiles/9/284/556/9-284-556.city.json.gz",
+      "rel": "item",
+      "type": "download",
+      "title": "CityJSON"
+    },
+    {
+      "href": "https://data.3dbag.nl/v20250903/tiles/9/284/556/9-284-556.gpkg.gz",
+      "rel": "item",
+      "type": "download",
+      "title": "GeoPackage"
+    },
+    {
+      "href": "https://data.3dbag.nl/v20250903/tiles/9/284/556/9-284-556-obj.zip",
+      "rel": "item",
+      "type": "download",
+      "title": "OBJ"
+    },
+    {
+      "href": "https://data.3dbag.nl/v20250903/tiles/9/284/556/9-284-556.ifc.zip",
+      "rel": "item",
+      "type": "download",
+      "title": "IFC"
+    }
+  ]
+}

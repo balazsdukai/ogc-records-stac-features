@@ -1,0 +1,22 @@
+{
+  "type": "Collection",
+  "id": "ahn5-stac",
+  "stac_version": "1.1.0",
+  "description": "Actueel Hoogtebestand Nederland 5 (AHN5)",
+  "license": "CC-BY-4.0",
+  "extent": {
+    "spatial": {
+      "bbox": [[3.2052, 50.7334, 7.2442, 53.5686]]
+    },
+    "temporal": {
+      "interval": [["2023-01-01T00:00:00Z", null]]
+    }
+  },
+  "links": [
+    {
+      "href": "http://localhost:8000/collections/ahn5-stac/37en1.json",
+      "rel": "item",
+      "title": "STAC Item of AHN5 tile 37EN1"
+    }
+  ]
+}
